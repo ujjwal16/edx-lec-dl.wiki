@@ -7,29 +7,21 @@ Inspired by the coursera plugin that allows a person to download all the videos 
 ### Packages Required
 Before downloading the appropriate script files from the repository the following packages should be installed in the system.
 *  BeautifulSoup  
-Description :  
-Link :  
+Description : Beautiful Soup is a Python library for pulling data out of HTML and XML files.  
+Documentation Link : http://www.crummy.com/software/BeautifulSoup/bs4/doc/  
 *  Pafy  
-Description :  
-Link :  
+Description : This package helps downloading in YouTube videos. 
+Documentation Link :  http://pythonhosted.org/Pafy/
 
 ***
 Also check for the following standard modules (usually pre-installed along with Python) :  
 * urllib  
-Description :  
-Link :  
 * urllib2  
-Description :  
-Link :  
 * cookielib  
-Description :  
-Link :  
 * json  
-Description :  
-Link :  
 * re  
-Description :  
-Link :  
+Details for the above mentioned standard libraries can be found on the following weblink   
+Documentation Link : https://docs.python.org/2/
 
 
 ***
